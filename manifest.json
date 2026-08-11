@@ -23,8 +23,7 @@
     {
       "resources": ["card_annotations.json"],
       "matches": [
-        "https://www.gamescom.global/de/epix/cards*",
-        "https://www.gamescom.global/en/epix/cards*"
+        "https://www.gamescom.global/*"
       ]
     }
   ]
