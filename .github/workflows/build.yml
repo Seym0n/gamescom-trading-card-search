@@ -23,7 +23,7 @@ jobs:
         run: |
           mkdir -p dist
           zip -r "dist/gamescom-tg-search-${{ steps.version.outputs.version }}.zip" \
-            manifest.json content.js content.css icons \
+            manifest.json content.js content.css icons card_annotations.json \
             -x '*.DS_Store'
 
       - name: Upload build artifact
