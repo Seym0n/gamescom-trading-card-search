@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Gamescom Cards Search",
+  "version": "1.0.0",
+  "description": "Adds a live search field to filter cards on the Gamescom epix cards pages.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.gamescom.global/de/epix/cards*",
+        "https://www.gamescom.global/en/epix/cards*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
